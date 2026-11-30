@@ -1,0 +1,4 @@
+model,best_params,grid_best_auc,default_acc,default_auc,tuned_acc,tuned_auc
+RandomForest,"{'clf__max_depth': None, 'clf__min_samples_leaf': 3, 'clf__n_estimators': 200}",0.8817929761018524,0.8125384470529158,0.8679699781787467,0.8316270165086938,0.8799499271913864
+XGBoost,"{'clf__learning_rate': 0.05, 'clf__max_depth': 3, 'clf__n_estimators': 100}",0.8818667303742036,0.8282593685267716,0.8789735949679578,0.8310683572908166,0.877788214390082
+LightGBM,"{'clf__learning_rate': 0.05, 'clf__n_estimators': 200, 'clf__num_leaves': 15}",0.8837410437939545,0.8305128366078716,0.8774212401354639,0.8293798254974577,0.8765167522025672

@@ -1,0 +1,141 @@
+{
+  "shape": [
+    891,
+    12
+  ],
+  "missing_pct": {
+    "PassengerId": 0.0,
+    "Survived": 0.0,
+    "Pclass": 0.0,
+    "Name": 0.0,
+    "Sex": 0.0,
+    "Age": 19.87,
+    "SibSp": 0.0,
+    "Parch": 0.0,
+    "Ticket": 0.0,
+    "Fare": 0.0,
+    "Cabin": 77.1,
+    "Embarked": 0.22
+  },
+  "target_dist": {
+    "0": 549,
+    "1": 342
+  },
+  "target_ratio": {
+    "0": 0.6162,
+    "1": 0.3838
+  },
+  "outliers_iqr": {
+    "Age": {
+      "lower": -6.69,
+      "upper": 64.81,
+      "n_outliers": 11,
+      "pct": 1.54,
+      "skew": 0.39
+    },
+    "Fare": {
+      "lower": -26.72,
+      "upper": 65.63,
+      "n_outliers": 116,
+      "pct": 13.02,
+      "skew": 4.79
+    },
+    "SibSp": {
+      "lower": -1.5,
+      "upper": 2.5,
+      "n_outliers": 46,
+      "pct": 5.16,
+      "skew": 3.7
+    },
+    "Parch": {
+      "lower": 0.0,
+      "upper": 0.0,
+      "n_outliers": 213,
+      "pct": 23.91,
+      "skew": 2.75
+    }
+  },
+  "describe": {
+    "Age": {
+      "count": 714.0,
+      "mean": 29.7,
+      "std": 14.53,
+      "min": 0.42,
+      "25%": 20.12,
+      "50%": 28.0,
+      "75%": 38.0,
+      "max": 80.0
+    },
+    "Fare": {
+      "count": 891.0,
+      "mean": 32.2,
+      "std": 49.69,
+      "min": 0.0,
+      "25%": 7.91,
+      "50%": 14.45,
+      "75%": 31.0,
+      "max": 512.33
+    },
+    "SibSp": {
+      "count": 891.0,
+      "mean": 0.52,
+      "std": 1.1,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 8.0
+    },
+    "Parch": {
+      "count": 891.0,
+      "mean": 0.38,
+      "std": 0.81,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 6.0
+    }
+  },
+  "surv_by_sex": {
+    "female": 0.742,
+    "male": 0.1889
+  },
+  "surv_by_pclass": {
+    "1": 0.6296,
+    "2": 0.4728,
+    "3": 0.2424
+  },
+  "surv_by_embarked": {
+    "C": 0.5536,
+    "Q": 0.3896,
+    "S": 0.337
+  },
+  "surv_by_sex_pclass": {
+    "female_1": 0.9681,
+    "female_2": 0.9211,
+    "female_3": 0.5,
+    "male_1": 0.3689,
+    "male_2": 0.1574,
+    "male_3": 0.1354
+  },
+  "age_missing_surv": {
+    "false": 0.4062,
+    "true": 0.2938
+  },
+  "corr_with_survived": {
+    "Survived": 1.0,
+    "Pclass": -0.3385,
+    "Age": -0.0772,
+    "SibSp": -0.0353,
+    "Parch": 0.0816,
+    "Fare": 0.2573
+  },
+  "corr_pclass_fare": -0.5495,
+  "corr_sibsp_parch": 0.4148,
+  "age_by_pclass_median": {
+    "1": 37.0,
+    "2": 29.0,
+    "3": 24.0
+  }
+}
