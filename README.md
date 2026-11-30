@@ -1,6 +1,6 @@
 # Titanic Feature Engineering
 
-Titanic 데이터로 결측치 처리, 인코딩, 스케일링, 변수 선택에 따른 성능을 비교한 과제입니다.
+Titanic 데이터로 결측치 처리, 인코딩, 스케일링, 변수 선택에 따른 성능 비교
 
 ## 실행 방법
 pip install pandas numpy matplotlib seaborn scikit-learn xgboost lightgbm shap
