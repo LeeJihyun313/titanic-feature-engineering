@@ -1,9 +1,10 @@
 """
 Titanic Feature Engineering Pipeline Experiments
-- 데이터: Kaggle Titanic train.csv (891 rows)
-- 실행: python titanic_fe_pipeline.py  (같은 폴더에 titanic.csv 필요)
+- 데이터: Kaggle Titanic train.csv
+- 실행: python titanic_fe_pipeline.py
 - 결과: results/*.csv, figures/*.png, results/summary.json
 """
+
 import os, json, warnings
 import numpy as np
 import pandas as pd
@@ -340,7 +341,7 @@ print(shap_imp.head(10).round(4))
 shap.summary_plot(sv, Xte_df, show=False, max_display=12)
 plt.tight_layout(); plt.savefig("figures/07_shap_summary.png", dpi=120, bbox_inches="tight"); plt.close()
 
-# 홀드아웃 성능 (참고)
+# 홀드아웃 성능
 hold = []
 for m in MODELS:
     mdl = get_model(m).fit(Xtr_t, ytr)
