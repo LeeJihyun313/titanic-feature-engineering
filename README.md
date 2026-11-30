@@ -8,4 +8,4 @@ python titanic_fe_pipeline.py
 
 titanic.csv는 Kaggle Titanic train.csv입니다.
 
-이 프로젝트의 코드와 보고서 초안은 생성형 AI의 도움을 받아 작성했습니다.
+### 이 프로젝트의 코드와 보고서 초안은 생성형 AI의 도움을 받아 작성했습니다.
